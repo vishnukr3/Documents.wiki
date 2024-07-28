@@ -1,4 +1,4 @@
-# Case Study: How to Avoid Scams in the Crypto World
+# Case Study on How to Avoid Scams in the Crypto World
 
 ## Introduction
 
